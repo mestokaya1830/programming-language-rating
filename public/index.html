@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Free Programming Language Rating" />
+    <meta
+      name="keywords"
+      content="Rating, Programming, Language, Javascript, Python, C#, C++, Ruby, Go, Java, Php"
+    />
+    <meta name="author" content="Mustafa Kaya Mesto" />
+    <link rel="stylesheet" href="/main.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <img src="/logo.webp" alt="" class="logo" />
+      <h1 class="title">
+        What is the best programming language out of these eight?
+      </h1>
+      <div class="content">
+        <canvas id="voteChart" style="height: 50vh; width: 80vw"></canvas>
+        <div class="btn-con">
+          <button class="voteBtns">JavaScript</button>
+          <button class="voteBtns">C#</button>
+          <button class="voteBtns">PHP</button>
+          <button class="voteBtns">Python</button>
+          <button class="voteBtns">Go</button>
+          <button class="voteBtns">Ruby</button>
+          <button class="voteBtns">Java</button>
+          <button class="voteBtns">C++</button>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.0/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./dom.js"></script>
+  </body>
+</html>
